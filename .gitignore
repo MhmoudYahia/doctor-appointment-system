@@ -1,0 +1,18 @@
+
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Local environment
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Database
+*.db
+*.sqlite
