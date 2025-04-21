@@ -1,0 +1,3 @@
+mod doctor_availability_controller;
+
+pub use doctor_availability_controller::DoctorAvailabilityController;

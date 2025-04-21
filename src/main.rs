@@ -27,7 +27,10 @@ async fn main() -> std::io::Result<()> {
                     )
                     .service(modules::doctor_appointment_management::shared::register(
                         db_pool.clone(),
-                    )),
+                    ))
+                    .service(modules::doctor_availability::shared::register(
+                        db_pool.clone(),
+                    ))
             )
     })
     .bind("127.0.0.1:8080")?

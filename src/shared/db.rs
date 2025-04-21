@@ -8,7 +8,7 @@ pub async fn init_db(db_url: &str, max_connections: u32) -> Result<PgPool, sqlx:
         .await?;
 
     // Run migrations if needed (optional)
-    // sqlx::migrate!("./migrations").run(&pool).await?;
+    sqlx::migrate!("./migrations").run(&pool).await?;
 
     Ok(pool)
 }
